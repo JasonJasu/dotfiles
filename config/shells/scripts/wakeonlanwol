@@ -1,15 +1,15 @@
 #!/bin/bash
 
 # definition of MAC addresses
-Jason-PC=01:12:46:82:ab:4f
+jason_pc=01:12:46:82:ab:4f
 options="Jason-PC\nQuit"
 
 answer="$(echo -e "$options" | dmenu -c -l 7 -p "WoL" )"
 
 
-case $answer is
+case $answer in
   "Jason-PC")
-    /usr/bin/wol $Jason-PC
+    /usr/bin/wol "$jason_pc"
     ;;
   "Quit")
     exit 0
