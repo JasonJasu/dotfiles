@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 
 ffmpeg -y \
 -framerate 30 -f x11grab -i :0.0 \

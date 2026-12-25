@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # archaei : Starting Music through dmenu using MPV 
 # dmenu, mpv, base_devel

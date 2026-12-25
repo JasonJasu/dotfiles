@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # archaei : 	Provide options for pressing dwm corner button
 # dmenu_run (dmenu), shutdown, restart, dwm termination

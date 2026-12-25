@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # definition of MAC addresses
 jason_pc=01:12:46:82:ab:4f
@@ -9,7 +9,7 @@ answer="$(echo -e "$options" | dmenu -c -l 7 -p "WoL" )"
 
 case $answer in
   "Jason-PC")
-    /usr/bin/wol "$jason_pc"
+    wol "$jason_pc"
     ;;
   "Quit")
     exit 0
