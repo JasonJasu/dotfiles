@@ -120,7 +120,6 @@ bindkey -v
 zstyle :compinstall filename '/home/archaei/.zshrc'
 
 autoload -Uz compinit
-compinit -d $HOME/.zcompdumps/
 # End of lines added by compinstall
 
 eval $(thefuck --alias)
