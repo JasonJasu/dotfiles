@@ -1,0 +1,12 @@
+# compiled binaries
+/dwm/dwm
+/dmenu/dmenu
+/dmenu/stest
+
+# build output
+*.o
+*.tar.gz
+
+# leftovers from patch
+*.orig
+*.rej
