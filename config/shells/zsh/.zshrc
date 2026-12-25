@@ -2,7 +2,6 @@
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # archaei : sourcing configs
-source $SHELLS_DIR/aliases 
 # source $SHELLS_DIR/zshPluginSources # if installed zsh plugins through pacman.
 
 ZSH_THEME="rkj-repos"
@@ -82,6 +81,9 @@ setopt appendhistory
 plugins=(git z fzf zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
+
+# archaei : source aliases after oh-my-zsh, it overwrites ls and la otherwise
+source $SHELLS_DIR/aliases
 
 # User configuration
 

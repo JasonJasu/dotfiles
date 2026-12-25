@@ -279,7 +279,8 @@ picom -b #run picom in background
 ## Other Useful Softwares
 
 ```bash
-sudo pacman -S nitrogen clipmenud flameshot kitty
+sudo pacman -S clipmenu flameshot kitty
+paru -S nitrogen # AUR only
 ```
 
 ## Starting xinit

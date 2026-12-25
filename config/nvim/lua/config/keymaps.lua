@@ -17,7 +17,7 @@ keymap.set("n", "<C-m>", "<C-i>", opts) -- Jumplist
 -- Tab Manipulating
 keymap.set("n", "te", ":tabedit<Return>", opts)
 keymap.set("n", "tn", ":tabnext<Return>", opts)
-keymap.set("n", "<tN", ":tabprev<Return>", opts)
+keymap.set("n", "tN", ":tabprev<Return>", opts)
 keymap.set("n", "<Tab>", ":tabnext<Return>", opts)
 keymap.set("n", "<S-Tab>", ":tabprev<Return>", opts)
 
